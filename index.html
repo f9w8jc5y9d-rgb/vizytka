@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090d18">
+  <title>Коля — особиста веб-візитка</title>
+  <style>
+    :root{--bg:#090d18;--panel:#111a2b;--text:#eef3ff;--muted:#a8b3c9;--blue:#69a7ff;--violet:#a78bfa}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:radial-gradient(ellipse at 80% 5%,#18274a 0,transparent 38%),var(--bg);color:var(--text);font-family:Inter,Arial,sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1080px,90%);margin:auto}
+    header{display:flex;justify-content:space-between;align-items:center;padding:25px 0}
+    .logo{font-weight:800;letter-spacing:1px;font-size:20px}.logo span{color:var(--blue)}
+    nav{display:flex;gap:24px;color:var(--muted);font-size:14px}
+    nav a:hover,.link:hover{color:var(--blue)}
+    .hero{min-height:570px;display:flex;align-items:center;padding:65px 0}
+    .eyebrow{color:var(--blue);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:12px}
+    h1{font-size:clamp(48px,8vw,82px);line-height:1.04;letter-spacing:-3px;margin:18px 0}
+    h1 span{background:linear-gradient(90deg,var(--blue),var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .intro{max-width:620px;color:var(--muted);font-size:18px}
+    .actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+    .btn{padding:12px 20px;border-radius:12px;background:linear-gradient(100deg,#438cf2,#8768ed);font-weight:700;display:inline-block}
+    .btn.secondary{background:transparent;border:1px solid #34415b}
+    section{padding:65px 0}
+    .section-title{font-size:32px;margin:0 0 12px;letter-spacing:-1px}
+    .sub{color:var(--muted);margin:0 0 28px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:linear-gradient(145deg,#141f33,#0f1727);border:1px solid #26334b;border-radius:18px;padding:25px;transition:.2s}
+    .card:hover{transform:translateY(-5px);border-color:#557db8}
+    .emoji{font-size:30px}.card h3{margin:12px 0 7px}.card p{color:var(--muted);margin:0}
+    .study a{color:var(--blue);font-weight:700;display:inline-block;margin-top:15px}
+    .about{display:grid;grid-template-columns:1.2fr .8fr;gap:35px;align-items:center}
+    .quote{padding:28px;border-left:3px solid var(--violet);background:#111a2b;border-radius:0 15px 15px 0;color:#cbd5e8}
+    footer{border-top:1px solid #26334b;padding:25px 0;color:var(--muted);font-size:13px}
+    @media(max-width:700px){nav{gap:12px;font-size:12px}.hero{min-height:480px;padding:45px 0}.grid{grid-template-columns:1fr}.about{grid-template-columns:1fr}section{padding:48px 0}h1{letter-spacing:-2px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="logo" href="#">K<span>.</span></a>
+      <nav><a href="#about">Про мене</a><a href="#interests">Інтереси</a><a href="#study">Навчання</a></nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <div class="eyebrow">Особиста веб-візитка · 11 клас</div>
+          <h1>Привіт! Я<br><span>Коля.</span></h1>
+          <p class="intro">Я учень 11 класу. Люблю дізнаватися нове, розвиватися та пробувати себе в різних сферах. Тут можна трохи більше дізнатися про мене та мої захоплення.</p>
+          <div class="actions">
+            <a class="btn" href="#about">Познайомитися</a>
+            <a class="btn secondary" href="#study">Мої ресурси</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="about">
+        <div class="about">
+          <div>
+            <div class="eyebrow">Коротко про мене</div>
+            <h2 class="section-title">Постійно рухаюся вперед</h2>
+            <p class="sub">Навчаюся у школі, цікавлюся сучасними технологіями та люблю заняття, які дають можливість отримувати новий досвід. Вважаю, що важливо не боятися помилок і постійно вдосконалюватися.</p>
+          </div>
+          <div class="quote">«Великі результати починаються з маленьких кроків».</div>
+        </div>
+      </section>
+
+      <section id="interests">
+        <div class="eyebrow">Що мені подобається</div>
+        <h2 class="section-title">Мої інтереси</h2>
+        <p class="sub">Кілька речей, якими я захоплююся у вільний час.</p>
+        <div class="grid">
+          <article class="card"><div class="emoji">🚵</div><h3>Велосипеди</h3><p>Люблю MTB, катання, стрибки та активний відпочинок на природі.</p></article>
+          <article class="card"><div class="emoji">🏎️</div><h3>Автомобілі й техніка</h3><p>Цікавлюся автомобілями, мотоциклами, їхніми характеристиками та технологіями.</p></article>
+          <article class="card"><div class="emoji">💻</div><h3>Технології</h3><p>Подобається дізнаватися про цифровий світ, сайти та можливості штучного інтелекту.</p></article>
+        </div>
+      </section>
+
+      <section id="study">
+        <div class="eyebrow">Корисні посилання</div>
+        <h2 class="section-title">Мої сайти для навчання</h2>
+        <p class="sub">Ресурси, які допомагають знаходити інформацію та вивчати нові теми.</p>
+        <div class="grid">
+          <article class="card study"><div class="emoji">📚</div><h3>На Урок</h3><p>Тести, навчальні матеріали та завдання з різних предметів.</p><a href="https://naurok.com.ua/" target="_blank" rel="noopener">Відкрити сайт ↗</a></article>
+          <article class="card study"><div class="emoji">🎓</div><h3>Khan Academy</h3><p>Безкоштовні уроки та пояснення з математики, науки й інших предметів.</p><a href="https://www.khanacademy.org/" target="_blank" rel="noopener">Відкрити сайт ↗</a></article>
+          <article class="card study"><div class="emoji">🌍</div><h3>Вікіпедія</h3><p>Енциклопедія для пошуку інформації та ознайомлення з новими темами.</p><a href="https://uk.wikipedia.org/" target="_blank" rel="noopener">Відкрити сайт ↗</a></article>
+        </div>
+      </section>
+    </main>
+    <footer>© 2026 Коля · Особиста веб-візитка</footer>
+  </div>
+</body>
+</html>
